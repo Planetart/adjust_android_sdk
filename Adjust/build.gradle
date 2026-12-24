@@ -10,6 +10,8 @@ buildscript {
         google()
     }
     dependencies {
+        // Remove once AGP resolves patched Bouncy Castle versions without this override.
+        classpath platform("org.bouncycastle:bc-jdk18on-bom:1.87")
         classpath "com.android.tools.build:gradle:$agp_version"
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
     }
